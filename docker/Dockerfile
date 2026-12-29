@@ -2,7 +2,7 @@
 # Образ установщика: claude-plugins и копия маркетплейса. Каталоги хоста монтируются:
 # ~/.claude — в /claude, проект — в /project (README).
 ARG GO_VERSION=1.27
-ARG ALPINE=3.24
+ARG ALPINE=3.25
 
 # --- Builder: на платформе сборки, кросс-компиляцией под целевую ---
 FROM --platform=$BUILDPLATFORM golang:${GO_VERSION}-alpine${ALPINE} AS builder

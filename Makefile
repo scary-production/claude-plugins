@@ -1,6 +1,6 @@
-GOLANGCI_LINT_VERSION := v2.14.0
+GOLANGCI_LINT_VERSION := v2.16.0
 # Claude Code для проверки плагинов: validate и test модов — API модов меняется между версиями.
-CLAUDE_CODE_VERSION   := 2.1.302
+CLAUDE_CODE_VERSION   := 2.1.358
 IMAGE                 ?= ghcr.io/scary-production/claude-plugins
 
 .PHONY: all build fmt fmt-check vet lint test shellcheck plugins-check ci image styles
